@@ -24,9 +24,3 @@ spec:
           value: "gowthamraj"
         - name: POSTGRES_PASSWORD
           value: "root"
-        volumeMounts:
-        - name: postgres-storage
-          mountPath: /var/lib/postgresql/data
-      volumes:
-      - name: postgres-storage
-        emptyDir: {}
